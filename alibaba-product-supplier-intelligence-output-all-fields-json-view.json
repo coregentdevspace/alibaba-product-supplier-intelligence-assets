@@ -1,0 +1,1803 @@
+[
+  {
+    "recordType": "product",
+    "productId": "1600565415955",
+    "productUrl": "https://www.alibaba.com/product-detail/Strong-Plastic-Storage-Bins-Boxes-Stackable_1600565415955.html",
+    "title": "Strong Plastic Storage Bins & Boxes Stackable Foldable Storage Box With Lid Living Room Bedroom",
+    "imageUrl": "https://sc04.alicdn.com/kf/H2bc8c68c99cc4e2e92af767c4d736513z.jpg",
+    "currency": "USD",
+    "priceType": "range",
+    "priceMin": 4.53,
+    "priceMax": 10.32,
+    "moq": {
+      "quantity": 20,
+      "unit": "pieces"
+    },
+    "priceTiers": null,
+    "leadTimes": [
+      {
+        "minQuantity": 1,
+        "maxQuantity": 100,
+        "days": 7
+      },
+      {
+        "minQuantity": 101,
+        "maxQuantity": 1000,
+        "days": 15
+      },
+      {
+        "minQuantity": 1001,
+        "maxQuantity": 10000,
+        "days": 35
+      }
+    ],
+    "targetQuantity": 1000,
+    "targetQuantityUnitPrice": null,
+    "targetQuantityPromotionUnitPrice": null,
+    "indicativeGoodsSubtotal": null,
+    "meetsMoq": true,
+    "targetQuantityNote": "no_quantity_tiers",
+    "categoryPath": [
+      "Home & Garden",
+      "Home Storage & Organization",
+      "Storage Containers",
+      "Storage Boxes & Bins"
+    ],
+    "variantAttributes": [
+      {
+        "name": "Size",
+        "values": [
+          "50*31*30cm"
+        ]
+      },
+      {
+        "name": "Color",
+        "values": [
+          "Transparent",
+          "Green",
+          "Yellow"
+        ]
+      }
+    ],
+    "shipsFrom": "CN",
+    "supplier": {
+      "supplierKey": "hzzhanyue",
+      "companyId": "244235322",
+      "name": "Huizhou Zhanyue Plastics Ltd",
+      "country": "CN",
+      "yearsOnAlibaba": 8,
+      "verified": false,
+      "verifiedManufacturer": false,
+      "businessType": "Manufacturer",
+      "assessed": true,
+      "storeRating": 4.5,
+      "onTimeDeliveryRate": "100.0%",
+      "responseTime": "≤5h",
+      "employees": null,
+      "profileUrl": "https://hzzhanyue.en.alibaba.com/company_profile.html"
+    },
+    "filterNotes": [],
+    "priceIsBindingQuote": false,
+    "observedAt": "2026-12-09T05:03:28.741Z"
+  },
+  {
+    "recordType": "product",
+    "productId": "1601617408156",
+    "productUrl": "https://www.alibaba.com/product-detail/Stackable-Grey-Fabric-Storage-Bin-with_1601617408156.html",
+    "title": "Stackable Grey Fabric Storage Bin with Lid - 2.5mm Extra Thick Board, Odorless Virgin Fabric Clothes Organizer for Wardrobe",
+    "imageUrl": "https://sc04.alicdn.com/kf/Hfa2f5b2835674cd0976928ffd46a9f21K.png",
+    "currency": "USD",
+    "priceType": "tiered",
+    "priceMin": 1.13,
+    "priceMax": 1.17,
+    "moq": {
+      "quantity": 200,
+      "unit": "pieces"
+    },
+    "priceTiers": [
+      {
+        "minQuantity": 200,
+        "maxQuantity": 999,
+        "unitPrice": 1.17,
+        "promotionUnitPrice": null
+      },
+      {
+        "minQuantity": 1000,
+        "maxQuantity": 4999,
+        "unitPrice": 1.15,
+        "promotionUnitPrice": null
+      },
+      {
+        "minQuantity": 5000,
+        "maxQuantity": null,
+        "unitPrice": 1.13,
+        "promotionUnitPrice": null
+      }
+    ],
+    "leadTimes": [
+      {
+        "minQuantity": 1,
+        "maxQuantity": 1000,
+        "days": 31
+      }
+    ],
+    "targetQuantity": 1000,
+    "targetQuantityUnitPrice": 1.15,
+    "targetQuantityPromotionUnitPrice": null,
+    "indicativeGoodsSubtotal": 1150,
+    "meetsMoq": true,
+    "targetQuantityNote": null,
+    "categoryPath": [
+      "Home & Garden",
+      "Home Storage & Organization",
+      "Storage Containers",
+      "Storage Boxes & Bins"
+    ],
+    "variantAttributes": [
+      {
+        "name": "Color",
+        "values": [
+          "Grey"
+        ]
+      },
+      {
+        "name": "Size",
+        "values": [
+          "30*30*30cm"
+        ]
+      }
+    ],
+    "shipsFrom": "CN",
+    "supplier": {
+      "supplierKey": "ycbuchao",
+      "companyId": "291697760",
+      "name": "Yancheng Buchao Home Furnishing Co., Ltd.",
+      "country": "CN",
+      "yearsOnAlibaba": 2,
+      "verified": true,
+      "verifiedManufacturer": true,
+      "businessType": "Manufacturer,Trading Company",
+      "assessed": false,
+      "storeRating": 5,
+      "onTimeDeliveryRate": "100.0%",
+      "responseTime": "≤4h",
+      "employees": "11-50",
+      "profileUrl": "https://ycbuchao.en.alibaba.com/company_profile.html"
+    },
+    "filterNotes": [],
+    "priceIsBindingQuote": false,
+    "observedAt": "2026-12-09T05:03:28.948Z"
+  },
+  {
+    "recordType": "product",
+    "productId": "60835390943",
+    "productUrl": "https://www.alibaba.com/product-detail/Kitchenware-Golden-Finished-Bread-Box-Food_60835390943.html",
+    "title": "Kitchenware Golden Finished Bread Box Food Storage Bin with Power Coating Bread Box",
+    "imageUrl": "https://sc04.alicdn.com/kf/HTB1QAu0avvsK1RjSspdq6AZepXaK.jpg",
+    "currency": "USD",
+    "priceType": "range",
+    "priceMin": 4.8,
+    "priceMax": 6,
+    "moq": {
+      "quantity": 500,
+      "unit": "pieces"
+    },
+    "priceTiers": null,
+    "leadTimes": null,
+    "targetQuantity": 1000,
+    "targetQuantityUnitPrice": null,
+    "targetQuantityPromotionUnitPrice": null,
+    "indicativeGoodsSubtotal": null,
+    "meetsMoq": true,
+    "targetQuantityNote": "no_quantity_tiers",
+    "categoryPath": [
+      "Home & Garden",
+      "Home Storage & Organization",
+      "Storage Containers",
+      "Storage Boxes & Bins"
+    ],
+    "variantAttributes": [
+      {
+        "name": "Color",
+        "values": [
+          "Light Grey",
+          "Gold"
+        ]
+      }
+    ],
+    "shipsFrom": "CN",
+    "supplier": {
+      "supplierKey": "asiawood",
+      "companyId": "237945421",
+      "name": "Jiangmen Asiawood Houseware Co., Ltd.",
+      "country": "CN",
+      "yearsOnAlibaba": 11,
+      "verified": false,
+      "verifiedManufacturer": false,
+      "businessType": "Manufacturer,Trading Company",
+      "assessed": false,
+      "storeRating": 5,
+      "onTimeDeliveryRate": "100.0%",
+      "responseTime": "≤3h",
+      "employees": null,
+      "profileUrl": "https://asiawood.en.alibaba.com/company_profile.html"
+    },
+    "filterNotes": [],
+    "priceIsBindingQuote": false,
+    "observedAt": "2026-12-09T05:03:30.027Z"
+  },
+  {
+    "recordType": "product",
+    "productId": "62199869028",
+    "productUrl": "https://www.alibaba.com/product-detail/Slat-Wall-Garage-Sundries-Plastic-Holder_62199869028.html",
+    "title": "Slat Wall Garage Sundries Plastic Holder Wall Mounted Basket Storage Bin",
+    "imageUrl": "https://sc04.alicdn.com/kf/HTB1OWj6Xxn1gK0jSZKPq6xvUXXa8.jpg",
+    "currency": "USD",
+    "priceType": "tiered",
+    "priceMin": 1.09,
+    "priceMax": 1.33,
+    "moq": {
+      "quantity": 10,
+      "unit": "pieces"
+    },
+    "priceTiers": [
+      {
+        "minQuantity": 10,
+        "maxQuantity": 99,
+        "unitPrice": 1.33,
+        "promotionUnitPrice": null
+      },
+      {
+        "minQuantity": 100,
+        "maxQuantity": 999,
+        "unitPrice": 1.16,
+        "promotionUnitPrice": null
+      },
+      {
+        "minQuantity": 1000,
+        "maxQuantity": null,
+        "unitPrice": 1.09,
+        "promotionUnitPrice": null
+      }
+    ],
+    "leadTimes": [
+      {
+        "minQuantity": 1,
+        "maxQuantity": 20,
+        "days": 14
+      }
+    ],
+    "targetQuantity": 1000,
+    "targetQuantityUnitPrice": 1.09,
+    "targetQuantityPromotionUnitPrice": null,
+    "indicativeGoodsSubtotal": 1090,
+    "meetsMoq": true,
+    "targetQuantityNote": null,
+    "categoryPath": [
+      "Home & Garden",
+      "Home Storage & Organization",
+      "Hooks & Wall Organisation",
+      "Wall Storage"
+    ],
+    "variantAttributes": [
+      {
+        "name": "Color",
+        "values": [
+          "Black"
+        ]
+      },
+      {
+        "name": "Capacity",
+        "values": [
+          "1-2L"
+        ]
+      },
+      {
+        "name": "Size",
+        "values": [
+          "M"
+        ]
+      }
+    ],
+    "shipsFrom": "CN",
+    "supplier": {
+      "supplierKey": "cargofix",
+      "companyId": "242367457",
+      "name": "Shanghai Hansheng International Trading Co., Ltd.",
+      "country": "CN",
+      "yearsOnAlibaba": 9,
+      "verified": false,
+      "verifiedManufacturer": false,
+      "businessType": "Manufacturer,Trading Company",
+      "assessed": false,
+      "storeRating": 4.9,
+      "onTimeDeliveryRate": "100.0%",
+      "responseTime": "≤3h",
+      "employees": null,
+      "profileUrl": "https://cargofix.en.alibaba.com/company_profile.html"
+    },
+    "filterNotes": [],
+    "priceIsBindingQuote": false,
+    "observedAt": "2026-12-09T05:03:30.472Z"
+  },
+  {
+    "recordType": "product",
+    "productId": "1601503704680",
+    "productUrl": "https://www.alibaba.com/product-detail/Frost-Fridge-Organizer-Bin-with-Handle_1601503704680.html",
+    "title": "Frost Fridge Organizer Bin with Handle Kitchen Food Storage Container for Refrigerator Storage Cooking Tray Storage Bin",
+    "imageUrl": "https://sc04.alicdn.com/kf/Hbad3ed1fae004a0393dc29432ad246deF.jpg",
+    "currency": "USD",
+    "priceType": "single",
+    "priceMin": 0.78,
+    "priceMax": 0.78,
+    "moq": {
+      "quantity": 100,
+      "unit": "pieces"
+    },
+    "priceTiers": null,
+    "leadTimes": [
+      {
+        "minQuantity": 1,
+        "maxQuantity": 2000,
+        "days": 20
+      },
+      {
+        "minQuantity": 2001,
+        "maxQuantity": 10000,
+        "days": 30
+      }
+    ],
+    "targetQuantity": 1000,
+    "targetQuantityUnitPrice": 0.78,
+    "targetQuantityPromotionUnitPrice": null,
+    "indicativeGoodsSubtotal": 780,
+    "meetsMoq": true,
+    "targetQuantityNote": null,
+    "categoryPath": [
+      "Home & Garden",
+      "Dinnerware,Coffee&Wine Set",
+      "Kitchen Storage",
+      "Fridge Organizer"
+    ],
+    "variantAttributes": [
+      {
+        "name": "Color",
+        "values": [
+          "HS-62016"
+        ]
+      },
+      {
+        "name": "Capacity",
+        "values": [
+          "3~5L"
+        ]
+      }
+    ],
+    "shipsFrom": "CN",
+    "supplier": {
+      "supplierKey": "hshousehold",
+      "companyId": "291577542",
+      "name": "Wuhan Huasheng Household Products Co., Ltd.",
+      "country": "CN",
+      "yearsOnAlibaba": 2,
+      "verified": false,
+      "verifiedManufacturer": false,
+      "businessType": "Trading Company",
+      "assessed": false,
+      "storeRating": 5,
+      "onTimeDeliveryRate": "90.9%",
+      "responseTime": "≤2h",
+      "employees": null,
+      "profileUrl": "https://hshousehold.en.alibaba.com/company_profile.html"
+    },
+    "filterNotes": [],
+    "priceIsBindingQuote": false,
+    "observedAt": "2026-12-09T05:03:31.070Z"
+  },
+  {
+    "recordType": "product",
+    "productId": "1601269024138",
+    "productUrl": "https://www.alibaba.com/product-detail/New-Convenient-Desktop-Storage-Container-Colorful_1601269024138.html",
+    "title": "New Convenient Desktop Storage Container Colorful Plastic Handbasket Clothes Sundries-Stackable Finishing Stationery Storage Bin",
+    "imageUrl": "https://sc04.alicdn.com/kf/H199943f52e1c465b883d21f3644ac4a5S.png",
+    "currency": "USD",
+    "priceType": "tiered",
+    "priceMin": 0.84,
+    "priceMax": 0.85,
+    "moq": {
+      "quantity": 2,
+      "unit": "pieces"
+    },
+    "priceTiers": [
+      {
+        "minQuantity": 2,
+        "maxQuantity": 4,
+        "unitPrice": 0.85,
+        "promotionUnitPrice": null
+      },
+      {
+        "minQuantity": 5,
+        "maxQuantity": null,
+        "unitPrice": 0.84,
+        "promotionUnitPrice": null
+      }
+    ],
+    "leadTimes": [
+      {
+        "minQuantity": 1,
+        "maxQuantity": 5,
+        "days": 7
+      }
+    ],
+    "targetQuantity": 1000,
+    "targetQuantityUnitPrice": 0.84,
+    "targetQuantityPromotionUnitPrice": null,
+    "indicativeGoodsSubtotal": 840,
+    "meetsMoq": true,
+    "targetQuantityNote": null,
+    "categoryPath": [
+      "Home & Garden",
+      "Home Storage & Organization",
+      "Storage Containers",
+      "Storage Boxes & Bins"
+    ],
+    "variantAttributes": [
+      {
+        "name": "Size",
+        "values": [
+          "Large"
+        ]
+      },
+      {
+        "name": "Color",
+        "values": [
+          "White",
+          "Sky Blue",
+          "Yellow",
+          "Blue"
+        ]
+      }
+    ],
+    "shipsFrom": "CN",
+    "supplier": {
+      "supplierKey": "zpdhouseware",
+      "companyId": "258449566",
+      "name": "Shenzhen Zhanpengda Houseware Co.,ltd.",
+      "country": "CN",
+      "yearsOnAlibaba": 6,
+      "verified": true,
+      "verifiedManufacturer": true,
+      "businessType": "Manufacturer,Trading Company",
+      "assessed": false,
+      "storeRating": 5,
+      "onTimeDeliveryRate": "100.0%",
+      "responseTime": "≤2h",
+      "employees": "11-50",
+      "profileUrl": "https://zpdhouseware.en.alibaba.com/company_profile.html"
+    },
+    "filterNotes": [],
+    "priceIsBindingQuote": false,
+    "observedAt": "2026-12-09T05:03:31.659Z"
+  },
+  {
+    "recordType": "product",
+    "productId": "1600193460428",
+    "productUrl": "https://www.alibaba.com/product-detail/Large-Capacity-Classic-Design-Rectangle-Foldable_1600193460428.html",
+    "title": "Large Capacity Classic Design Rectangle Foldable Linen Storage Box Factory's Hot Sales Clothing Storage Bin with Lid",
+    "imageUrl": "https://sc04.alicdn.com/kf/Heae75638174d4a43968aab83547bd0bai.png",
+    "currency": "USD",
+    "priceType": "tiered",
+    "priceMin": 1.99,
+    "priceMax": 2.09,
+    "moq": {
+      "quantity": 300,
+      "unit": "pieces"
+    },
+    "priceTiers": [
+      {
+        "minQuantity": 300,
+        "maxQuantity": 999,
+        "unitPrice": 2.09,
+        "promotionUnitPrice": null
+      },
+      {
+        "minQuantity": 1000,
+        "maxQuantity": 1999,
+        "unitPrice": 2.05,
+        "promotionUnitPrice": null
+      },
+      {
+        "minQuantity": 2000,
+        "maxQuantity": null,
+        "unitPrice": 1.99,
+        "promotionUnitPrice": null
+      }
+    ],
+    "leadTimes": [
+      {
+        "minQuantity": 1,
+        "maxQuantity": 1000,
+        "days": 15
+      },
+      {
+        "minQuantity": 1001,
+        "maxQuantity": 2000,
+        "days": 22
+      }
+    ],
+    "targetQuantity": 1000,
+    "targetQuantityUnitPrice": 2.05,
+    "targetQuantityPromotionUnitPrice": null,
+    "indicativeGoodsSubtotal": 2050,
+    "meetsMoq": true,
+    "targetQuantityNote": null,
+    "categoryPath": [
+      "Home & Garden",
+      "Home Storage & Organization",
+      "Storage Containers",
+      "Storage Boxes & Bins"
+    ],
+    "variantAttributes": [
+      {
+        "name": "Color",
+        "values": [
+          "Grey"
+        ]
+      },
+      {
+        "name": "Size",
+        "values": [
+          "Medium"
+        ]
+      }
+    ],
+    "shipsFrom": "CN",
+    "supplier": {
+      "supplierKey": "skystarpackaging",
+      "companyId": "230984715",
+      "name": "Shenzhen Skystar Packaging Co., Ltd.",
+      "country": "CN",
+      "yearsOnAlibaba": 13,
+      "verified": false,
+      "verifiedManufacturer": false,
+      "businessType": "Manufacturer",
+      "assessed": false,
+      "storeRating": null,
+      "onTimeDeliveryRate": "100.0%",
+      "responseTime": "≤2h",
+      "employees": null,
+      "profileUrl": "https://skystarpackaging.en.alibaba.com/company_profile.html"
+    },
+    "filterNotes": [],
+    "priceIsBindingQuote": false,
+    "observedAt": "2026-12-09T05:03:32.132Z"
+  },
+  {
+    "recordType": "product",
+    "productId": "62334141733",
+    "productUrl": "https://www.alibaba.com/product-detail/Bamboo-Food-Storage-Bin-with-Rolltop_62334141733.html",
+    "title": "Bamboo Food Storage Bin with Rolltop Plastic Cover Kitchen Counter Bread Box",
+    "imageUrl": "https://sc04.alicdn.com/kf/H23f31a445e114cb59a76d40495d01c93V.jpg",
+    "currency": "USD",
+    "priceType": "range",
+    "priceMin": 2.8,
+    "priceMax": 6.8,
+    "moq": {
+      "quantity": 500,
+      "unit": "pieces"
+    },
+    "priceTiers": null,
+    "leadTimes": [
+      {
+        "minQuantity": 1,
+        "maxQuantity": 1000,
+        "days": 35
+      }
+    ],
+    "targetQuantity": 1000,
+    "targetQuantityUnitPrice": null,
+    "targetQuantityPromotionUnitPrice": null,
+    "indicativeGoodsSubtotal": null,
+    "meetsMoq": true,
+    "targetQuantityNote": "no_quantity_tiers",
+    "categoryPath": [
+      "Home & Garden",
+      "Home Storage & Organization",
+      "Storage Containers",
+      "Storage Boxes & Bins"
+    ],
+    "variantAttributes": [
+      {
+        "name": "Color",
+        "values": [
+          "Natural"
+        ]
+      }
+    ],
+    "shipsFrom": "CN",
+    "supplier": {
+      "supplierKey": "shoobam",
+      "companyId": "240521260",
+      "name": "Fuzhou Shoobam International Trading Co., Ltd.",
+      "country": "CN",
+      "yearsOnAlibaba": 10,
+      "verified": false,
+      "verifiedManufacturer": false,
+      "businessType": "Trading Company",
+      "assessed": false,
+      "storeRating": 5,
+      "onTimeDeliveryRate": "100.0%",
+      "responseTime": "≤3h",
+      "employees": null,
+      "profileUrl": "https://shoobam.en.alibaba.com/company_profile.html"
+    },
+    "filterNotes": [],
+    "priceIsBindingQuote": false,
+    "observedAt": "2026-12-09T05:03:32.261Z"
+  },
+  {
+    "recordType": "product",
+    "productId": "1601396105075",
+    "productUrl": "https://www.alibaba.com/product-detail/Clear-Plastic-Storage-Bins-Pantry-Organizers_1601396105075.html",
+    "title": "Clear Plastic Storage Bins Pantry Organizers and Storage or Kitchen Organization and Storage Containers Bins for Organizing",
+    "imageUrl": "https://sc04.alicdn.com/kf/Hbed059eb3f9e47b5a2305f1f1ef7d5ef9.jpg",
+    "currency": "USD",
+    "priceType": "single",
+    "priceMin": 1.69,
+    "priceMax": 1.69,
+    "moq": {
+      "quantity": 3000,
+      "unit": "pieces"
+    },
+    "priceTiers": [
+      {
+        "minQuantity": 3000,
+        "maxQuantity": null,
+        "unitPrice": 1.69,
+        "promotionUnitPrice": null
+      }
+    ],
+    "leadTimes": [
+      {
+        "minQuantity": 1,
+        "maxQuantity": 3000,
+        "days": 25
+      }
+    ],
+    "targetQuantity": 1000,
+    "targetQuantityUnitPrice": null,
+    "targetQuantityPromotionUnitPrice": null,
+    "indicativeGoodsSubtotal": null,
+    "meetsMoq": false,
+    "targetQuantityNote": "below_moq",
+    "categoryPath": [
+      "Home & Garden",
+      "Home Storage & Organization",
+      "Storage Containers",
+      "Storage Boxes & Bins"
+    ],
+    "variantAttributes": [
+      {
+        "name": "Color",
+        "values": [
+          "White"
+        ]
+      },
+      {
+        "name": "Size",
+        "values": [
+          "Large"
+        ]
+      }
+    ],
+    "shipsFrom": "CN",
+    "supplier": {
+      "supplierKey": "th-plastic",
+      "companyId": "50041731",
+      "name": "Ningbo Haishu Jishigang Tianhong Plastic Factory",
+      "country": "CN",
+      "yearsOnAlibaba": 21,
+      "verified": false,
+      "verifiedManufacturer": false,
+      "businessType": "Manufacturer,Trading Company",
+      "assessed": false,
+      "storeRating": 0,
+      "onTimeDeliveryRate": "100.0%",
+      "responseTime": "≤5h",
+      "employees": null,
+      "profileUrl": "https://th-plastic.en.alibaba.com/company_profile.html"
+    },
+    "filterNotes": [],
+    "priceIsBindingQuote": false,
+    "observedAt": "2026-12-09T05:03:33.309Z"
+  },
+  {
+    "recordType": "product",
+    "productId": "1600986152676",
+    "productUrl": "https://www.alibaba.com/product-detail/Bamboo-Storage-Bin-Multipurpose-Stacking-Bins_1600986152676.html",
+    "title": "Bamboo Storage Bin Multipurpose Stacking Bins Ideal for Kitchen Pantry Vegetables Potato and Onion Storage Bin",
+    "imageUrl": "https://sc04.alicdn.com/kf/H91d8c910cde2447484a3cbaee729d999z.jpg",
+    "currency": "USD",
+    "priceType": "tiered",
+    "priceMin": 2.9,
+    "priceMax": 3.8,
+    "moq": {
+      "quantity": 500,
+      "unit": "pieces"
+    },
+    "priceTiers": [
+      {
+        "minQuantity": 500,
+        "maxQuantity": 1999,
+        "unitPrice": 3.8,
+        "promotionUnitPrice": null
+      },
+      {
+        "minQuantity": 2000,
+        "maxQuantity": null,
+        "unitPrice": 2.9,
+        "promotionUnitPrice": null
+      }
+    ],
+    "leadTimes": [
+      {
+        "minQuantity": 1,
+        "maxQuantity": 500,
+        "days": 25
+      },
+      {
+        "minQuantity": 501,
+        "maxQuantity": 2000,
+        "days": 30
+      }
+    ],
+    "targetQuantity": 1000,
+    "targetQuantityUnitPrice": 3.8,
+    "targetQuantityPromotionUnitPrice": null,
+    "indicativeGoodsSubtotal": 3800,
+    "meetsMoq": true,
+    "targetQuantityNote": null,
+    "categoryPath": [
+      "Home & Garden",
+      "Home Storage & Organization",
+      "Storage Containers",
+      "Storage Boxes & Bins"
+    ],
+    "variantAttributes": [
+      {
+        "name": "Color",
+        "values": [
+          "Nature Bamboo color"
+        ]
+      },
+      {
+        "name": "Size",
+        "values": [
+          "17.2x15x12.5cm"
+        ]
+      }
+    ],
+    "shipsFrom": "CN",
+    "supplier": {
+      "supplierKey": "fjdonghe",
+      "companyId": "259612009",
+      "name": "Nanping Yanping Donghe Household Items Co., Ltd.",
+      "country": "CN",
+      "yearsOnAlibaba": 6,
+      "verified": false,
+      "verifiedManufacturer": false,
+      "businessType": "Trading Company",
+      "assessed": false,
+      "storeRating": 5,
+      "onTimeDeliveryRate": "100.0%",
+      "responseTime": "≤2h",
+      "employees": null,
+      "profileUrl": "https://fjdonghe.en.alibaba.com/company_profile.html"
+    },
+    "filterNotes": [],
+    "priceIsBindingQuote": false,
+    "observedAt": "2026-12-09T05:03:33.389Z"
+  },
+  {
+    "recordType": "product",
+    "productId": "1600960742487",
+    "productUrl": "https://www.alibaba.com/product-detail/Customized-Color-Logo-500Ml-Reusable-Gym_1600960742487.html",
+    "title": "Customized Color Logo 500Ml Reusable Gym Sport Metal Bottles Stainless Steel Vacuum Flasks Drinking Water Bottle",
+    "imageUrl": "https://sc04.alicdn.com/kf/H1b550b6d554f4dc98ad4f8acfc94fbbeg.jpg",
+    "currency": "USD",
+    "priceType": "tiered",
+    "priceMin": 0.99,
+    "priceMax": 2.3,
+    "moq": {
+      "quantity": 50,
+      "unit": "pieces"
+    },
+    "priceTiers": [
+      {
+        "minQuantity": 50,
+        "maxQuantity": 99,
+        "unitPrice": 2.3,
+        "promotionUnitPrice": null
+      },
+      {
+        "minQuantity": 100,
+        "maxQuantity": 999,
+        "unitPrice": 2.2,
+        "promotionUnitPrice": null
+      },
+      {
+        "minQuantity": 1000,
+        "maxQuantity": 199999,
+        "unitPrice": 2.1,
+        "promotionUnitPrice": null
+      },
+      {
+        "minQuantity": 200000,
+        "maxQuantity": null,
+        "unitPrice": 0.99,
+        "promotionUnitPrice": null
+      }
+    ],
+    "leadTimes": [
+      {
+        "minQuantity": 1,
+        "maxQuantity": 1000,
+        "days": 31
+      }
+    ],
+    "targetQuantity": 1000,
+    "targetQuantityUnitPrice": 2.1,
+    "targetQuantityPromotionUnitPrice": null,
+    "indicativeGoodsSubtotal": 2100,
+    "meetsMoq": true,
+    "targetQuantityNote": null,
+    "categoryPath": [
+      "Home & Garden",
+      "Drinkware & Accessories",
+      "Drinkware",
+      "Stainless Steel Tumblers"
+    ],
+    "variantAttributes": [
+      {
+        "name": "Color",
+        "values": [
+          "Please contact us"
+        ]
+      },
+      {
+        "name": "Capacity",
+        "values": [
+          "500ml"
+        ]
+      }
+    ],
+    "shipsFrom": "CN",
+    "supplier": {
+      "supplierKey": "bindokj",
+      "companyId": "259731892",
+      "name": "Chengdu Binduo Technology Co., Ltd.",
+      "country": "CN",
+      "yearsOnAlibaba": 6,
+      "verified": true,
+      "verifiedManufacturer": false,
+      "businessType": "Manufacturer,Trading Company",
+      "assessed": true,
+      "storeRating": 4.8,
+      "onTimeDeliveryRate": "99.4%",
+      "responseTime": "≤2h",
+      "employees": "11-50",
+      "profileUrl": "https://bindokj.en.alibaba.com/company_profile.html"
+    },
+    "filterNotes": [],
+    "priceIsBindingQuote": false,
+    "observedAt": "2026-12-09T05:03:34.328Z"
+  },
+  {
+    "recordType": "product",
+    "productId": "1601394830074",
+    "productUrl": "https://www.alibaba.com/product-detail/Wholesale-Custom-LOGO-500ml-750ml-Double_1601394830074.html",
+    "title": "Wholesale Custom LOGO 500ml 750ml Double Wall Insulated Vacuum Termos Matte Coating Small Mouth Stainless Steel Water Bottle",
+    "imageUrl": "https://sc04.alicdn.com/kf/A68720c9b843b48899ee91241aa0cfaf7X.jpg",
+    "currency": "USD",
+    "priceType": "tiered",
+    "priceMin": 2.05,
+    "priceMax": 2.8,
+    "moq": {
+      "quantity": 50,
+      "unit": "pieces"
+    },
+    "priceTiers": [
+      {
+        "minQuantity": 50,
+        "maxQuantity": 499,
+        "unitPrice": 2.8,
+        "promotionUnitPrice": null
+      },
+      {
+        "minQuantity": 500,
+        "maxQuantity": 999,
+        "unitPrice": 2.74,
+        "promotionUnitPrice": null
+      },
+      {
+        "minQuantity": 1000,
+        "maxQuantity": 49999,
+        "unitPrice": 2.69,
+        "promotionUnitPrice": null
+      },
+      {
+        "minQuantity": 50000,
+        "maxQuantity": null,
+        "unitPrice": 2.05,
+        "promotionUnitPrice": null
+      }
+    ],
+    "leadTimes": [
+      {
+        "minQuantity": 1,
+        "maxQuantity": 10000,
+        "days": 31
+      }
+    ],
+    "targetQuantity": 1000,
+    "targetQuantityUnitPrice": 2.69,
+    "targetQuantityPromotionUnitPrice": null,
+    "indicativeGoodsSubtotal": 2690,
+    "meetsMoq": true,
+    "targetQuantityNote": null,
+    "categoryPath": [
+      "Home & Garden",
+      "Drinkware & Accessories",
+      "Drinkware",
+      "Stainless Steel Tumblers"
+    ],
+    "variantAttributes": [
+      {
+        "name": "Color",
+        "values": [
+          "Violet",
+          "Pink",
+          "Red",
+          "Orange",
+          "Sky Blue",
+          "Light Green",
+          "White",
+          "Beige",
+          "Deep Blue",
+          "Black",
+          "Light Yellow",
+          "Chocolate",
+          "Brown",
+          "Blue"
+        ]
+      },
+      {
+        "name": "Capacity",
+        "values": [
+          "350ml(11.83fl.oz)",
+          "500ml(16.91fl.oz)",
+          "750ml(25.36fl.oz)"
+        ]
+      }
+    ],
+    "shipsFrom": "CN",
+    "supplier": {
+      "supplierKey": "chinamedo",
+      "companyId": "243653444",
+      "name": "Hangzhou Medo Import And Export Co., Ltd.",
+      "country": "CN",
+      "yearsOnAlibaba": 9,
+      "verified": true,
+      "verifiedManufacturer": true,
+      "businessType": "Manufacturer,Trading Company",
+      "assessed": true,
+      "storeRating": 4.9,
+      "onTimeDeliveryRate": "99.1%",
+      "responseTime": "≤2h",
+      "employees": "101-200",
+      "profileUrl": "https://chinamedo.en.alibaba.com/company_profile.html"
+    },
+    "filterNotes": [],
+    "priceIsBindingQuote": false,
+    "observedAt": "2026-12-09T05:03:34.442Z"
+  },
+  {
+    "recordType": "product",
+    "productId": "1601441682086",
+    "productUrl": "https://www.alibaba.com/product-detail/Creative-Border-Telescopic-Silicone-Foldable-Water_1601441682086.html",
+    "title": "Creative Border Telescopic Silicone Foldable Water Bottle 500ml Leak-Proof Reusable Dishwasher Microwave Safe for Outdoor Sports",
+    "imageUrl": "https://sc04.alicdn.com/kf/Hc9ce7ec4c8734e59b8cfa80cb99224cd7.jpg",
+    "currency": "USD",
+    "priceType": "range",
+    "priceMin": 1.04,
+    "priceMax": 2.01,
+    "moq": {
+      "quantity": 20,
+      "unit": "pieces"
+    },
+    "priceTiers": null,
+    "leadTimes": [
+      {
+        "minQuantity": 1,
+        "maxQuantity": 630,
+        "days": 12
+      },
+      {
+        "minQuantity": 631,
+        "maxQuantity": 1000,
+        "days": 21
+      }
+    ],
+    "targetQuantity": 1000,
+    "targetQuantityUnitPrice": null,
+    "targetQuantityPromotionUnitPrice": null,
+    "indicativeGoodsSubtotal": null,
+    "meetsMoq": true,
+    "targetQuantityNote": "no_quantity_tiers",
+    "categoryPath": [
+      "Home & Garden",
+      "Drinkware & Accessories",
+      "Drinkware",
+      "Silicon Drinkware"
+    ],
+    "variantAttributes": [
+      {
+        "name": "Capacity",
+        "values": [
+          "500 ml"
+        ]
+      },
+      {
+        "name": "Color",
+        "values": [
+          "Black",
+          "Pink",
+          "Red",
+          "Orange",
+          "Violet",
+          "green",
+          "Dark gray",
+          "Sky blue",
+          "Dark violet",
+          "Lake green",
+          "Emerald green",
+          "Dark green"
+        ]
+      }
+    ],
+    "shipsFrom": "CN",
+    "supplier": {
+      "supplierKey": "rubberbandproducts",
+      "companyId": "232748024",
+      "name": "Yiwu U-Touch Plastic Rubber Products Co., Ltd.",
+      "country": "CN",
+      "yearsOnAlibaba": 12,
+      "verified": true,
+      "verifiedManufacturer": true,
+      "businessType": "Manufacturer,Trading Company",
+      "assessed": false,
+      "storeRating": 4.7,
+      "onTimeDeliveryRate": "100.0%",
+      "responseTime": "≤2h",
+      "employees": "11-50",
+      "profileUrl": "https://rubberbandproducts.en.alibaba.com/company_profile.html"
+    },
+    "filterNotes": [],
+    "priceIsBindingQuote": false,
+    "observedAt": "2026-12-09T05:03:35.276Z"
+  },
+  {
+    "recordType": "product",
+    "productId": "1601955903937",
+    "productUrl": "https://www.alibaba.com/product-detail/Sports-dropshipping-student-eco-friendly-private_1601955903937.html",
+    "title": "Sports dropshipping student eco friendly private label women smart water bottle hydration reminder custom water bottle",
+    "imageUrl": "https://sc04.alicdn.com/kf/Hbf2aee0d06004a8cb09d1ce0a9efa082Z.png",
+    "currency": "USD",
+    "priceType": "tiered",
+    "priceMin": 2,
+    "priceMax": 5,
+    "moq": {
+      "quantity": 1,
+      "unit": "pieces"
+    },
+    "priceTiers": [
+      {
+        "minQuantity": 1,
+        "maxQuantity": 999999,
+        "unitPrice": 5,
+        "promotionUnitPrice": null
+      },
+      {
+        "minQuantity": 1000000,
+        "maxQuantity": null,
+        "unitPrice": 2,
+        "promotionUnitPrice": null
+      }
+    ],
+    "leadTimes": [
+      {
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "days": 7
+      }
+    ],
+    "targetQuantity": 1000,
+    "targetQuantityUnitPrice": 5,
+    "targetQuantityPromotionUnitPrice": null,
+    "indicativeGoodsSubtotal": 5000,
+    "meetsMoq": true,
+    "targetQuantityNote": null,
+    "categoryPath": [
+      "Home & Garden",
+      "Drinkware & Accessories",
+      "Drinkware",
+      "Plastic Drinkware"
+    ],
+    "variantAttributes": [
+      {
+        "name": "Color",
+        "values": [
+          "Sky Blue"
+        ]
+      },
+      {
+        "name": "Capacity",
+        "values": [
+          "1.0 L"
+        ]
+      }
+    ],
+    "shipsFrom": "CN",
+    "supplier": {
+      "supplierKey": "zghonghu",
+      "companyId": "292905974",
+      "name": "Dongguan Honghu Plastic Technology Co., Ltd.",
+      "country": "CN",
+      "yearsOnAlibaba": 1,
+      "verified": false,
+      "verifiedManufacturer": false,
+      "businessType": "Manufacturer",
+      "assessed": false,
+      "storeRating": null,
+      "onTimeDeliveryRate": "100.0%",
+      "responseTime": "≤1h",
+      "employees": null,
+      "profileUrl": "https://zghonghu.en.alibaba.com/company_profile.html"
+    },
+    "filterNotes": [],
+    "priceIsBindingQuote": false,
+    "observedAt": "2026-12-09T05:03:35.594Z"
+  },
+  {
+    "recordType": "product",
+    "productId": "1601394725894",
+    "productUrl": "https://www.alibaba.com/product-detail/500ml-750ml-1000ml-BPA-Free-Double_1601394725894.html",
+    "title": "500ml 750ml 1000ml BPA Free Double Wall Stainless Water Tumbler Vacuum Insulated Stainless Steel Water Bottles With Lids",
+    "imageUrl": "https://sc04.alicdn.com/kf/H2221c04493964325a99acf5e4e2f220cK.jpg",
+    "currency": "USD",
+    "priceType": "tiered",
+    "priceMin": 1.85,
+    "priceMax": 2.85,
+    "moq": {
+      "quantity": 50,
+      "unit": "pieces"
+    },
+    "priceTiers": [
+      {
+        "minQuantity": 50,
+        "maxQuantity": 999,
+        "unitPrice": 2.85,
+        "promotionUnitPrice": null
+      },
+      {
+        "minQuantity": 1000,
+        "maxQuantity": 4999,
+        "unitPrice": 2.65,
+        "promotionUnitPrice": null
+      },
+      {
+        "minQuantity": 5000,
+        "maxQuantity": 19999,
+        "unitPrice": 2.35,
+        "promotionUnitPrice": null
+      },
+      {
+        "minQuantity": 20000,
+        "maxQuantity": null,
+        "unitPrice": 1.85,
+        "promotionUnitPrice": null
+      }
+    ],
+    "leadTimes": [
+      {
+        "minQuantity": 1,
+        "maxQuantity": 10000,
+        "days": 31
+      }
+    ],
+    "targetQuantity": 1000,
+    "targetQuantityUnitPrice": 2.65,
+    "targetQuantityPromotionUnitPrice": null,
+    "indicativeGoodsSubtotal": 2650,
+    "meetsMoq": true,
+    "targetQuantityNote": null,
+    "categoryPath": [
+      "Home & Garden",
+      "Drinkware & Accessories",
+      "Drinkware",
+      "Stainless Steel Tumblers"
+    ],
+    "variantAttributes": [
+      {
+        "name": "Color",
+        "values": [
+          "Chocolate",
+          "Deep Blue",
+          "Light Green",
+          "Sky Blue",
+          "White",
+          "Black",
+          "Brown",
+          "Green",
+          "Orange",
+          "Plum",
+          "Yellow",
+          "Pink"
+        ]
+      },
+      {
+        "name": "Capacity",
+        "values": [
+          "501-600ml(16.94-20.29fl.oz)",
+          "701-800ml(23.70-27.05fl.oz)",
+          "901-1000ml(30.47-33.81fl.oz)"
+        ]
+      }
+    ],
+    "shipsFrom": "CN",
+    "supplier": {
+      "supplierKey": "medo",
+      "companyId": "230538595",
+      "name": "Hangzhou Medo Import And Export Co., Ltd.",
+      "country": "CN",
+      "yearsOnAlibaba": 12,
+      "verified": true,
+      "verifiedManufacturer": true,
+      "businessType": "Manufacturer,Trading Company",
+      "assessed": true,
+      "storeRating": 4.8,
+      "onTimeDeliveryRate": "100.0%",
+      "responseTime": "≤1h",
+      "employees": "101-200",
+      "profileUrl": "https://medo.en.alibaba.com/company_profile.html"
+    },
+    "filterNotes": [],
+    "priceIsBindingQuote": false,
+    "observedAt": "2026-12-09T05:03:36.355Z"
+  },
+  {
+    "recordType": "product",
+    "productId": "1600981611818",
+    "productUrl": "https://www.alibaba.com/product-detail/High-Quality-Custom-Logo-500ml-Temperature_1600981611818.html",
+    "title": "High Quality Custom Logo 500ml Temperature Smart Water Bottles Insulated Smart Water Bottle With Led Temperature Display",
+    "imageUrl": "https://sc04.alicdn.com/kf/H1776c260f5e649018bbb5cebb28cda812.jpg",
+    "currency": "USD",
+    "priceType": "tiered",
+    "priceMin": 1.76,
+    "priceMax": 2.13,
+    "moq": {
+      "quantity": 100,
+      "unit": "pieces"
+    },
+    "priceTiers": [
+      {
+        "minQuantity": 100,
+        "maxQuantity": 499,
+        "unitPrice": 2.13,
+        "promotionUnitPrice": null
+      },
+      {
+        "minQuantity": 500,
+        "maxQuantity": 4999,
+        "unitPrice": 1.96,
+        "promotionUnitPrice": null
+      },
+      {
+        "minQuantity": 5000,
+        "maxQuantity": 9999,
+        "unitPrice": 1.85,
+        "promotionUnitPrice": null
+      },
+      {
+        "minQuantity": 10000,
+        "maxQuantity": null,
+        "unitPrice": 1.76,
+        "promotionUnitPrice": null
+      }
+    ],
+    "leadTimes": [
+      {
+        "minQuantity": 1,
+        "maxQuantity": 10000,
+        "days": 31
+      }
+    ],
+    "targetQuantity": 1000,
+    "targetQuantityUnitPrice": 1.96,
+    "targetQuantityPromotionUnitPrice": null,
+    "indicativeGoodsSubtotal": 1960,
+    "meetsMoq": true,
+    "targetQuantityNote": null,
+    "categoryPath": [
+      "Home & Garden",
+      "Drinkware & Accessories",
+      "Drinkware",
+      "Stainless Steel Tumblers"
+    ],
+    "variantAttributes": [
+      {
+        "name": "Capacity",
+        "values": [
+          "401-500ml"
+        ]
+      },
+      {
+        "name": "Color",
+        "values": [
+          "Red",
+          "Violet",
+          "Deep Blue",
+          "Light Green",
+          "Treasure Blue",
+          "Yellow",
+          "Pink",
+          "Beige",
+          "Black",
+          "drak green",
+          "Gold",
+          "Grey",
+          "White",
+          "Matte Black",
+          "Matte Blue",
+          "Matte Drak Black",
+          "Matte Gold",
+          "Matte Green",
+          "Matte Red",
+          "Matte White",
+          "Orange"
+        ]
+      }
+    ],
+    "shipsFrom": "CN",
+    "supplier": {
+      "supplierKey": "medo",
+      "companyId": "230538595",
+      "name": "Hangzhou Medo Import And Export Co., Ltd.",
+      "country": "CN",
+      "yearsOnAlibaba": 12,
+      "verified": true,
+      "verifiedManufacturer": true,
+      "businessType": "Manufacturer,Trading Company",
+      "assessed": true,
+      "storeRating": 4.8,
+      "onTimeDeliveryRate": "100.0%",
+      "responseTime": "≤1h",
+      "employees": "101-200",
+      "profileUrl": "https://medo.en.alibaba.com/company_profile.html"
+    },
+    "filterNotes": [],
+    "priceIsBindingQuote": false,
+    "observedAt": "2026-12-09T05:03:36.720Z"
+  },
+  {
+    "recordType": "product",
+    "productId": "1601959320089",
+    "productUrl": "https://www.alibaba.com/product-detail/Custom-Logo-32oz-Stainless-Steel-Water_1601959320089.html",
+    "title": "Custom Logo 32oz Stainless Steel Water Bottle with 2-in-1 Hybrid Lid Pop-up Chug & Dust-proof Straw for Fitness Gym Training",
+    "imageUrl": "https://sc04.alicdn.com/kf/H6c8d4303c5ff4aa7ae40b42aa6ade2f2R.jpg",
+    "currency": "USD",
+    "priceType": "tiered",
+    "priceMin": 2.99,
+    "priceMax": 4.2,
+    "moq": {
+      "quantity": 25,
+      "unit": "pieces"
+    },
+    "priceTiers": [
+      {
+        "minQuantity": 25,
+        "maxQuantity": 99,
+        "unitPrice": 4.2,
+        "promotionUnitPrice": null
+      },
+      {
+        "minQuantity": 100,
+        "maxQuantity": 999,
+        "unitPrice": 4.1,
+        "promotionUnitPrice": null
+      },
+      {
+        "minQuantity": 1000,
+        "maxQuantity": 199999,
+        "unitPrice": 3.9,
+        "promotionUnitPrice": null
+      },
+      {
+        "minQuantity": 200000,
+        "maxQuantity": null,
+        "unitPrice": 2.99,
+        "promotionUnitPrice": null
+      }
+    ],
+    "leadTimes": [
+      {
+        "minQuantity": 1,
+        "maxQuantity": 1000,
+        "days": 31
+      }
+    ],
+    "targetQuantity": 1000,
+    "targetQuantityUnitPrice": 3.9,
+    "targetQuantityPromotionUnitPrice": null,
+    "indicativeGoodsSubtotal": 3900,
+    "meetsMoq": true,
+    "targetQuantityNote": null,
+    "categoryPath": [
+      "Home & Garden",
+      "Drinkware & Accessories",
+      "Drinkware",
+      "Stainless Steel Tumblers"
+    ],
+    "variantAttributes": [
+      {
+        "name": "Color",
+        "values": [
+          "stock color"
+        ]
+      },
+      {
+        "name": "Capacity",
+        "values": [
+          "32oz"
+        ]
+      }
+    ],
+    "shipsFrom": "CN",
+    "supplier": {
+      "supplierKey": "bindokj",
+      "companyId": "259731892",
+      "name": "Chengdu Binduo Technology Co., Ltd.",
+      "country": "CN",
+      "yearsOnAlibaba": 6,
+      "verified": true,
+      "verifiedManufacturer": false,
+      "businessType": "Manufacturer,Trading Company",
+      "assessed": true,
+      "storeRating": 4.8,
+      "onTimeDeliveryRate": "99.4%",
+      "responseTime": "≤2h",
+      "employees": "11-50",
+      "profileUrl": "https://bindokj.en.alibaba.com/company_profile.html"
+    },
+    "filterNotes": [],
+    "priceIsBindingQuote": false,
+    "observedAt": "2026-12-09T05:03:37.461Z"
+  },
+  {
+    "recordType": "product",
+    "productId": "1601636917991",
+    "productUrl": "https://www.alibaba.com/product-detail/BSBH-Custom-Logo-Glass-Bottle-Water_1601636917991.html",
+    "title": "BSBH Custom Logo Glass Bottle Water 500ml 750ml 1000ml Transparent Water Bottle Empty Portable Sports Glass Clear Water Bottle",
+    "imageUrl": "https://sc04.alicdn.com/kf/Hfa1b1d92f99d492e893307b4e4b1790bo.jpg",
+    "currency": "USD",
+    "priceType": "tiered",
+    "priceMin": 0.2,
+    "priceMax": 0.52,
+    "moq": {
+      "quantity": 100,
+      "unit": "pieces"
+    },
+    "priceTiers": [
+      {
+        "minQuantity": 100,
+        "maxQuantity": 499,
+        "unitPrice": 0.52,
+        "promotionUnitPrice": null
+      },
+      {
+        "minQuantity": 500,
+        "maxQuantity": 999,
+        "unitPrice": 0.45,
+        "promotionUnitPrice": null
+      },
+      {
+        "minQuantity": 1000,
+        "maxQuantity": 99999,
+        "unitPrice": 0.38,
+        "promotionUnitPrice": null
+      },
+      {
+        "minQuantity": 100000,
+        "maxQuantity": null,
+        "unitPrice": 0.2,
+        "promotionUnitPrice": null
+      }
+    ],
+    "leadTimes": [
+      {
+        "minQuantity": 1,
+        "maxQuantity": 5000,
+        "days": 15
+      },
+      {
+        "minQuantity": 5001,
+        "maxQuantity": 50000,
+        "days": 30
+      },
+      {
+        "minQuantity": 50001,
+        "maxQuantity": 100000,
+        "days": 31
+      }
+    ],
+    "targetQuantity": 1000,
+    "targetQuantityUnitPrice": 0.38,
+    "targetQuantityPromotionUnitPrice": null,
+    "indicativeGoodsSubtotal": 380,
+    "meetsMoq": true,
+    "targetQuantityNote": null,
+    "categoryPath": [
+      "Home & Garden",
+      "Drinkware & Accessories",
+      "Drinkware",
+      "Other Drinkware"
+    ],
+    "variantAttributes": [
+      {
+        "name": "Color",
+        "values": [
+          "custom color"
+        ]
+      },
+      {
+        "name": "Capacity",
+        "values": [
+          "300 mL(10.14fl.oz)",
+          "500 ml(16.91fl.oz)",
+          "750 mL(25.36fl.oz)",
+          "1000 mL(33.81fl.oz)"
+        ]
+      }
+    ],
+    "shipsFrom": "CN",
+    "supplier": {
+      "supplierKey": "bond-global",
+      "companyId": "240332833",
+      "name": "Fuzhou Bison Import And Export Co., Ltd.",
+      "country": "CN",
+      "yearsOnAlibaba": 9,
+      "verified": true,
+      "verifiedManufacturer": false,
+      "businessType": "Trading Company",
+      "assessed": true,
+      "storeRating": 4.9,
+      "onTimeDeliveryRate": "98.8%",
+      "responseTime": "≤3h",
+      "employees": "11-50",
+      "profileUrl": "https://bond-global.en.alibaba.com/company_profile.html"
+    },
+    "filterNotes": [],
+    "priceIsBindingQuote": false,
+    "observedAt": "2026-12-09T05:03:39.260Z"
+  },
+  {
+    "recordType": "product",
+    "productId": "1601399683716",
+    "productUrl": "https://www.alibaba.com/product-detail/Custom-Logo-Rubber-Coated-Water-Bottle_1601399683716.html",
+    "title": "Custom Logo Rubber Coated Water Bottle 350ml 500ml 750ml 1000ml Vacuum Insulated Stainless Steel Sports Flask Leak Proof Travel",
+    "imageUrl": "https://sc04.alicdn.com/kf/H4d9df400caa745878dd53c235b44c82fk.png",
+    "currency": "USD",
+    "priceType": "tiered",
+    "priceMin": 2.27,
+    "priceMax": 2.52,
+    "moq": {
+      "quantity": 100,
+      "unit": "pieces"
+    },
+    "priceTiers": [
+      {
+        "minQuantity": 100,
+        "maxQuantity": 499,
+        "unitPrice": 2.52,
+        "promotionUnitPrice": null
+      },
+      {
+        "minQuantity": 500,
+        "maxQuantity": 2999,
+        "unitPrice": 2.39,
+        "promotionUnitPrice": null
+      },
+      {
+        "minQuantity": 3000,
+        "maxQuantity": null,
+        "unitPrice": 2.27,
+        "promotionUnitPrice": null
+      }
+    ],
+    "leadTimes": [
+      {
+        "minQuantity": 1,
+        "maxQuantity": 10000,
+        "days": 15
+      }
+    ],
+    "targetQuantity": 1000,
+    "targetQuantityUnitPrice": 2.39,
+    "targetQuantityPromotionUnitPrice": null,
+    "indicativeGoodsSubtotal": 2390,
+    "meetsMoq": true,
+    "targetQuantityNote": null,
+    "categoryPath": [
+      "Home & Garden",
+      "Drinkware & Accessories",
+      "Drinkware",
+      "Stainless Steel Tumblers"
+    ],
+    "variantAttributes": [
+      {
+        "name": "Color",
+        "values": [
+          "Avocado Green",
+          "Rose Pink",
+          "Black",
+          "Coffee",
+          "Beige",
+          "Cyan White",
+          "Navy Blue",
+          "Deep Pink",
+          "Deep Red",
+          "Grey",
+          "Lake Blue",
+          "Lake Green",
+          "Light Blue",
+          "Orange",
+          "Pink",
+          "Purple",
+          "Red",
+          "Royalblue",
+          "White",
+          "Yellow"
+        ]
+      },
+      {
+        "name": "Capacity",
+        "values": [
+          "301-400ml(10.18-13.53fl.oz)",
+          "401-500ml(13.56-16.91fl.oz)",
+          "701-800ml(23.70-27.05fl.oz)",
+          "901-1000ml(30.47-33.81fl.oz)"
+        ]
+      }
+    ],
+    "shipsFrom": "CN",
+    "supplier": {
+      "supplierKey": "prejoytech",
+      "companyId": "291388930",
+      "name": "Sichuan Prejoy Technology Co., Ltd.",
+      "country": "CN",
+      "yearsOnAlibaba": 2,
+      "verified": true,
+      "verifiedManufacturer": false,
+      "businessType": "Trading Company",
+      "assessed": false,
+      "storeRating": 4.6,
+      "onTimeDeliveryRate": "100.0%",
+      "responseTime": "≤2h",
+      "employees": "201-300",
+      "profileUrl": "https://prejoytech.en.alibaba.com/company_profile.html"
+    },
+    "filterNotes": [],
+    "priceIsBindingQuote": false,
+    "observedAt": "2026-12-09T05:03:40.160Z"
+  },
+  {
+    "recordType": "product",
+    "productId": "1601691649030",
+    "productUrl": "https://www.alibaba.com/product-detail/Direct-Manufacturing-OEM-ODM-Water-Bottle_1601691649030.html",
+    "title": "Direct Manufacturing OEM/ODM Water Bottle 400ml for Marathon and Racing Events Thin & Light Easy Squeeze",
+    "imageUrl": "https://sc04.alicdn.com/kf/H588b49a590b045589d5d1cc83f2133eaK.png",
+    "currency": "USD",
+    "priceType": "tiered",
+    "priceMin": 0.55,
+    "priceMax": 1.64,
+    "moq": {
+      "quantity": 100,
+      "unit": "pieces"
+    },
+    "priceTiers": [
+      {
+        "minQuantity": 100,
+        "maxQuantity": 999,
+        "unitPrice": 1.64,
+        "promotionUnitPrice": null
+      },
+      {
+        "minQuantity": 1000,
+        "maxQuantity": 4999,
+        "unitPrice": 0.82,
+        "promotionUnitPrice": null
+      },
+      {
+        "minQuantity": 5000,
+        "maxQuantity": 19999,
+        "unitPrice": 0.65,
+        "promotionUnitPrice": null
+      },
+      {
+        "minQuantity": 20000,
+        "maxQuantity": null,
+        "unitPrice": 0.55,
+        "promotionUnitPrice": null
+      }
+    ],
+    "leadTimes": [
+      {
+        "minQuantity": 1,
+        "maxQuantity": 100,
+        "days": 14
+      },
+      {
+        "minQuantity": 101,
+        "maxQuantity": 1000,
+        "days": 25
+      },
+      {
+        "minQuantity": 1001,
+        "maxQuantity": 5000,
+        "days": 35
+      }
+    ],
+    "targetQuantity": 1000,
+    "targetQuantityUnitPrice": 0.82,
+    "targetQuantityPromotionUnitPrice": null,
+    "indicativeGoodsSubtotal": 820,
+    "meetsMoq": true,
+    "targetQuantityNote": null,
+    "categoryPath": [
+      "Sports & Entertainment",
+      "Fitness & Body Building",
+      "Sports Bottles"
+    ],
+    "variantAttributes": [
+      {
+        "name": "Color",
+        "values": [
+          "White+blue cap",
+          "White+orange cap",
+          "Black",
+          "Khaki"
+        ]
+      }
+    ],
+    "shipsFrom": "CN",
+    "supplier": {
+      "supplierKey": "szcssj",
+      "companyId": "292095072",
+      "name": "Shenzhen Chan Dynasty Plastics Mfy Ltd",
+      "country": "CN",
+      "yearsOnAlibaba": 2,
+      "verified": false,
+      "verifiedManufacturer": false,
+      "businessType": "Manufacturer,Trading Company",
+      "assessed": false,
+      "storeRating": 5,
+      "onTimeDeliveryRate": "100.0%",
+      "responseTime": "≤2h",
+      "employees": null,
+      "profileUrl": "https://szcssj.en.alibaba.com/company_profile.html"
+    },
+    "filterNotes": [],
+    "priceIsBindingQuote": false,
+    "observedAt": "2026-12-09T05:03:41.359Z"
+  }
+]
